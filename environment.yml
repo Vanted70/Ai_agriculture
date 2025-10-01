@@ -1,0 +1,20 @@
+name: weedai-uav
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.13.7
+  - pip
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - opencv
+  - jupyter
+  - pip:
+      - ultralytics==8.2.0   # YOLOv8
+      - labelme              # annotációhoz
+      - roboflow             # dataset kezeléshez
+      - albumentations       # augmentáció
+      - tqdm
+      - ipykernel            # VSCode/Jupyter kernel integráció

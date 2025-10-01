@@ -1,0 +1,8 @@
+path: ./new_test
+
+train: images/train
+val: images/valid
+test: images/test
+
+nc: 1
+names: ['weed']

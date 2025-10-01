@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['weed']
+
+roboflow:
+  workspace: ai-agriculture-5m6co
+  project: weed-detection-qtgkk
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ai-agriculture-5m6co/weed-detection-qtgkk/dataset/2

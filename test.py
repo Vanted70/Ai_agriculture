@@ -1,6 +1,16 @@
-from roboflow import Roboflow
+from ultralytics import YOLO
 
-rf = Roboflow(api_key="aXECSWNl8LkOGugUS2Pa")
-project = rf.workspace("project1-dmiv2").project("weed-crop-d3rit")
-version = project.version(5)
-dataset = version.download("yolov8")
+# Modell betöltése
+model = YOLO(r"C:\Imi\Ai_agriculture\runs\detect\train3\weights\best.pt")
+
+# Predikció a teszt képekre
+results = model.predict(
+    source=r"C:\Imi\Ai_agriculture\weed_ai\test\images", save=True, stream=True
+)
+
+# Ha akarsz valamit csinálni az eredményekkel
+for result in results:
+    boxes = result.boxes  # detektált dobozok
+    masks = result.masks  # ha van szegmentáció
+    probs = result.probs  # osztály valószínűségek
+    # ide jöhet feldolgozás
