@@ -1,7 +1,0 @@
-path: C:\Imi\Ai_agriculture\new_test\dataset_tiles
-train: images/train
-val: images/val
-test: images/test
-
-nc: 1
-names: ['weed']
