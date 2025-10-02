@@ -1,11 +1,11 @@
 task: detect
 mode: train
 model: yolov8n.pt
-data: C:\Imi\Ai_agriculture\weed_ai\data.yaml
-epochs: 100
+data: C:\Imi\Ai_agriculture\new_test\dataset\data.yaml
+epochs: 10
 time: null
 patience: 100
-batch: 16
+batch: 8
 imgsz: 640
 save: true
 save_period: -1
